@@ -1,6 +1,6 @@
 @MethodsReturnNonnullByDefault
 @ParametersAreNonnullByDefault
-package dev.anvilcraft.addon.template.mixin;
+package dev.tushen.twentyminuteionocraft.mixin;
 
 import net.minecraft.MethodsReturnNonnullByDefault;
 
