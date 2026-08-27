@@ -12,7 +12,8 @@ import dev.tushen.twentyminuteionocraft.TwentyMinuteIonocraft;
 public class IonocraftBackpackItemMixin {
     @ModifyConstant(
         method = {"getEnergyStored", "preventEnergyOverflow", "addEnergy", "refreshPower"},
-        constant = @Constant(intValue = 16_000_000)
+        constant = @Constant(intValue = 16_000_000),
+        remap = false
     )
     private static int modifyMaxEnergy(int originalMaxEnergy) {
         return TwentyMinuteIonocraft.CONFIG.maxEnergy;
@@ -20,7 +21,8 @@ public class IonocraftBackpackItemMixin {
 
     @ModifyConstant(
         method = {"getFlightTime", "appendHoverText"},
-        constant = @Constant(intValue = 5000)
+        constant = @Constant(intValue = 5000),
+        remap = false
     )
     private static int modifyFlightConsumption(int originalFlightConsumption) {
         return TwentyMinuteIonocraft.CONFIG.flightConsumption;
@@ -28,7 +30,8 @@ public class IonocraftBackpackItemMixin {
 
     @ModifyConstant(
         method = "playerTick",
-        constant = @Constant(intValue = -5000)
+        constant = @Constant(intValue = -5000),
+        remap = false
     )
     private static int modifyFlightConsumptionNegative(int originalFlightConsumption) {
         return -TwentyMinuteIonocraft.CONFIG.flightConsumption;

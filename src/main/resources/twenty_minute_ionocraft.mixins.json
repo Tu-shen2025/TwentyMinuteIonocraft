@@ -6,8 +6,7 @@
   "mixins": [
     "IonocraftBackpackItemMixin",
     "ServerPlayerIonocraftMixin",
-    "DisplayItemsGeneratorMixin",
-    "CapabilitiesEventListenerMixin"
+    "DisplayItemsGeneratorMixin"
   ],
   "client": [
     "IonocraftBackpackHUDMixin",

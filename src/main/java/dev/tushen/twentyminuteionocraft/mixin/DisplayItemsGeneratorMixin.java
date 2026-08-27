@@ -9,7 +9,8 @@ import org.spongepowered.asm.mixin.injection.Constant;
 public class DisplayItemsGeneratorMixin {
     @ModifyConstant(
         method = "ionoCraftBackpack",
-        constant = @Constant(intValue = 16_000_000)
+        constant = @Constant(intValue = 16_000_000),
+        remap = false
     )
     private static int modifyMaxEnergy(int originalMaxEnergy) {
         return dev.tushen.twentyminuteionocraft.TwentyMinuteIonocraft.CONFIG.maxEnergy;

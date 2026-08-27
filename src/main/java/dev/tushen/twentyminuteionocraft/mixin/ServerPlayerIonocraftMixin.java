@@ -9,7 +9,7 @@ import net.minecraft.server.level.ServerPlayer;
 
 import dev.tushen.twentyminuteionocraft.TwentyMinuteIonocraft;
 
-@Mixin(ServerPlayer.class)
+@Mixin(value = ServerPlayer.class, priority = 1100)
 public class ServerPlayerIonocraftMixin {
     @Dynamic(mixin = dev.dubhe.anvilcraft.mixin.ServerPlayerMixin.class)
     @ModifyConstant(
