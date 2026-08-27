@@ -1,6 +1,6 @@
 @MethodsReturnNonnullByDefault
 @ParametersAreNonnullByDefault
-package dev.anvilcraft.addon.template;
+package dev.tushen.twentyminuteionocraft;
 
 import net.minecraft.MethodsReturnNonnullByDefault;
 

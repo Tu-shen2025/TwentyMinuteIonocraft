@@ -1,4 +1,4 @@
-package dev.anvilcraft.addon.template;
+package dev.tushen.twentyminuteionocraft;
 
 import com.mojang.logging.LogUtils;
 import dev.anvilcraft.lib.v2.config.ConfigManager;
