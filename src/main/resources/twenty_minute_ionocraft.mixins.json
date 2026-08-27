@@ -5,9 +5,14 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "IonocraftBackpackItemMixin",
-    "ServerPlayerIonocraftMixin"
+    "ServerPlayerIonocraftMixin",
+    "DisplayItemsGeneratorMixin",
+    "CapabilitiesEventListenerMixin"
   ],
-  "client": [],
+  "client": [
+    "IonocraftBackpackHUDMixin",
+    "IonocraftBackpackDecorationMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   },
