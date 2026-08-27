@@ -3,7 +3,9 @@
   "minVersion": "0.8",
   "package": "dev.tushen.twentyminuteionocraft.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "IonocraftBackpackItemMixin"
+  ],
   "client": [],
   "injectors": {
     "defaultRequire": 1
