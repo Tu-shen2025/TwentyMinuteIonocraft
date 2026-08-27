@@ -33,26 +33,4 @@ public class IonocraftBackpackItemMixin {
     private static int modifyFlightConsumptionNegative(int originalFlightConsumption) {
         return -TwentyMinuteIonocraft.CONFIG.flightConsumption;
     }
-
-    @Dynamic(mixin = dev.dubhe.anvilcraft.mixin.ServerPlayerMixin.class)
-    @Mixin(ServerPlayer.class)
-    @ModifyConstant(
-        method = "anvilcraft$gridTick",
-        constant = @Constant(intValue = 16_000_000),
-        remap = false
-    )
-    private static int ServerPlayerIonocraftMixin(int originalMaxEnergy) {
-        return TwentyMinuteIonocraft.CONFIG.maxEnergy;
-    }
-
-    @Dynamic(mixin = dev.dubhe.anvilcraft.mixin.ServerPlayerMixin.class)
-    @Mixin(ServerPlayer.class)
-    @ModifyConstant(
-        method = "anvilcraft$gridTick",
-        constant = @Constant(intValue = 5000),
-        remap = false
-    )
-    private static int ServerPlayerFlightConsumptionMixin(int originalFlightConsumption) {
-        return TwentyMinuteIonocraft.CONFIG.flightConsumption;
-    }
 }
