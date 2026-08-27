@@ -9,7 +9,7 @@ import dev.dubhe.anvilcraft.event.CapabilitiesEventListener;
 @Mixin(CapabilitiesEventListener.class)
 public class CapabilitiesEventListenerMixin {
     @ModifyConstant(
-        method = "registerCapabilities$26",
+        method = "lambda$registerCapabilities$26",
         constant = @Constant(intValue = 16_000_000),
         remap = false
     )

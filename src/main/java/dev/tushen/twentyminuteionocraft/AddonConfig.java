@@ -9,7 +9,7 @@ import net.neoforged.fml.config.ModConfig;
 public class AddonConfig {
     @Comment("Maximum energy capacity of the Ionocraft Backpack.")
     @BoundedDiscrete(min = 1, max = 1_000_000_000)
-    public int maxEnergy = 10_000;
+    public int maxEnergy = 120_000_000;
     @Comment("Energy consumption per tick while flying.")
     @BoundedDiscrete(min = 1, max = 1_000_000_000)
     public int flightConsumption = 5000;
