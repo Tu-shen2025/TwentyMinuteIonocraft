@@ -9,10 +9,10 @@ import dev.dubhe.anvilcraft.client.renderer.item.decoration.IonocraftBackpackDec
 public class IonocraftBackpackDecorationMixin {
     @ModifyConstant(
         method = "render",
-        constant = @Constant(intValue = 16_000_000),
+        constant = @Constant(floatValue = 16_000_000.0f),
         remap = false
     )
-    private static int modifyMaxEnergy(int originalMaxEnergy) {
-        return dev.tushen.twentyminuteionocraft.TwentyMinuteIonocraft.CONFIG.maxEnergy;
+    private static float modifyMaxEnergy(float originalMaxEnergy) {
+        return (float) dev.tushen.twentyminuteionocraft.TwentyMinuteIonocraft.CONFIG.maxEnergy;
     }
 }

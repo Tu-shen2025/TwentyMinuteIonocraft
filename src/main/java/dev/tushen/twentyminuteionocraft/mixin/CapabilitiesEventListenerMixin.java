@@ -9,8 +9,9 @@ import dev.dubhe.anvilcraft.event.CapabilitiesEventListener;
 @Mixin(CapabilitiesEventListener.class)
 public class CapabilitiesEventListenerMixin {
     @ModifyConstant(
-        method = "registerCapabilities",
-        constant = @Constant(intValue = 16_000_000)
+        method = "registerCapabilities$26",
+        constant = @Constant(intValue = 16_000_000),
+        remap = false
     )
     private static int modifyMaxEnergy(int originalMaxEnergy) {
         return dev.tushen.twentyminuteionocraft.TwentyMinuteIonocraft.CONFIG.maxEnergy;

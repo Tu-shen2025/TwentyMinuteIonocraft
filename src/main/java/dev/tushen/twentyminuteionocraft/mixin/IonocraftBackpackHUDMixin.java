@@ -10,10 +10,10 @@ import dev.dubhe.anvilcraft.client.hud.IonocraftBackpackHUD;
 public class IonocraftBackpackHUDMixin {
     @ModifyConstant(
         method = "renderBackpack",
-        constant = @Constant(intValue = 16_000_000),
+        constant = @Constant(floatValue = 16_000_000.0f),
         remap = false
     )
-    private static int modifyMaxEnergy(int originalMaxEnergy) {
-        return dev.tushen.twentyminuteionocraft.TwentyMinuteIonocraft.CONFIG.maxEnergy;
+    private static float modifyMaxEnergy(float originalMaxEnergy) {
+        return (float) dev.tushen.twentyminuteionocraft.TwentyMinuteIonocraft.CONFIG.maxEnergy;
     }
 }
