@@ -3,8 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - releases/**
-      - dev/**
+      - main
     paths:
       - src/**
       - gradle/**
@@ -71,4 +70,4 @@ jobs:
         uses: Anvil-Dev/dedicated-server-launch-test@1.21.1-neoforge
         with:
           mod: build/libs/${{ steps.properties.outputs.mod_id }}-neoforge-${{ steps.version.outputs.version }}.jar
-          extra-mods: anvilcraft:1.21.1-1.5.0+hotfix.1572
+          extra-mods: anvilcraft:1.21.1-1.5.0+hotfix.2199
