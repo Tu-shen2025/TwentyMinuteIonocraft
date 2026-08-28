@@ -11,6 +11,7 @@ on:
       - dependencies.gradle
       - gradle.properties
       - settings.gradle
+      - .github/workflows/**
 
 jobs:
   build:
@@ -70,4 +71,4 @@ jobs:
         uses: Anvil-Dev/dedicated-server-launch-test@1.21.1-neoforge
         with:
           mod: build/libs/${{ steps.properties.outputs.mod_id }}-neoforge-${{ steps.version.outputs.version }}.jar
-          extra-mods: anvilcraft:1.21.1-1.6.0+hotfix.2199
+          extra-mods: anvilcraft:1.21.1-1.6.0+snapshot.2199
